@@ -10,7 +10,7 @@ import GuessScreen from './screens/GuessScreen';
 import VictoryScreen from './screens/VictoryScreen';
 import DefeatScreen from './screens/DefeatScreen';
 
-// ── Stats helpers ────────────────────────────────────────────────
+
 function loadStats() {
   try {
     const raw = localStorage.getItem('akinator_stats');
@@ -24,7 +24,6 @@ function saveStats(stats) {
   localStorage.setItem('akinator_stats', JSON.stringify(stats));
 }
 
-// ── App ──────────────────────────────────────────────────────────
 export default function App() {
   const [screen, setScreen] = useState('welcome');
   const [sessionId, setSessionId] = useState(null);
@@ -37,14 +36,14 @@ export default function App() {
   const [error, setError] = useState(null);
   const [stats, setStats] = useState(loadStats);
 
-  // Auto-dismiss errors
+
   useEffect(() => {
     if (!error) return;
     const t = setTimeout(() => setError(null), 4000);
     return () => clearTimeout(t);
   }, [error]);
 
-  // ── Start Game ─────────────────────────────────────────────────
+
   const handleStart = useCallback(async () => {
     if (isProcessing) return;
     setIsProcessing(true);
@@ -71,7 +70,7 @@ export default function App() {
     }
   }, [isProcessing, sessionId]);
 
-  // ── Answer ─────────────────────────────────────────────────────
+
   const handleAnswer = useCallback(async (answerId) => {
     if (isProcessing || !sessionId) return;
     setIsProcessing(true);
@@ -101,7 +100,7 @@ export default function App() {
     }
   }, [isProcessing, sessionId]);
 
-  // ── Back ───────────────────────────────────────────────────────
+
   const handleBack = useCallback(async () => {
     if (isProcessing || !sessionId || step <= 0) return;
     setIsProcessing(true);
@@ -119,7 +118,7 @@ export default function App() {
     }
   }, [isProcessing, sessionId, step]);
 
-  // ── Guess Yes ──────────────────────────────────────────────────
+
   const handleGuessYes = useCallback(() => {
     const newStats = { totalGames: stats.totalGames + 1, wins: stats.wins + 1 };
     saveStats(newStats);
@@ -129,7 +128,7 @@ export default function App() {
     setSessionId(null);
   }, [stats, sessionId]);
 
-  // ── Guess No ───────────────────────────────────────────────────
+
   const handleGuessNo = useCallback(async () => {
     if (isProcessing || !sessionId) return;
     setIsProcessing(true);
@@ -155,7 +154,7 @@ export default function App() {
         if (sessionId) endSession(sessionId);
         setSessionId(null);
       } else if (data.type === 'question') {
-        // Guess was wrong — continue() excluded it and returned a new question
+
         setQuestion(data.question);
         setAnswers(data.answers);
         setStep(data.step);
@@ -172,7 +171,7 @@ export default function App() {
     }
   }, [isProcessing, sessionId, stats]);
 
-  // ── Play Again ─────────────────────────────────────────────────
+
   const handlePlayAgain = useCallback(() => {
     setScreen('welcome');
     setGuess(null);
@@ -181,7 +180,7 @@ export default function App() {
     setProgress(0);
   }, []);
 
-  // ── Render ─────────────────────────────────────────────────────
+
   return (
     <div className="relative w-full h-screen overflow-hidden">
       <ParticleCanvas />

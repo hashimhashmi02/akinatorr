@@ -1,7 +1,4 @@
-/**
- * API Client — communicates with the Express backend
- * All game logic is handled server-side via aki-api
- */
+
 
 const API_BASE = '/api';
 
@@ -96,6 +93,6 @@ export async function endSession(sessionId) {
   try {
     await fetch(`${API_BASE}/session/${sessionId}`, { method: 'DELETE' });
   } catch {
-    // Silent cleanup failure is fine
+
   }
 }

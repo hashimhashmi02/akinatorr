@@ -154,6 +154,16 @@ export default function App() {
         }, 800);
         if (sessionId) endSession(sessionId);
         setSessionId(null);
+      } else if (data.type === 'question') {
+        // Guess was wrong — continue() excluded it and returned a new question
+        setQuestion(data.question);
+        setAnswers(data.answers);
+        setStep(data.step);
+        setProgress(data.progress);
+        setTimeout(() => {
+          setScreen('question');
+          setIsProcessing(false);
+        }, 500);
       }
     } catch (err) {
       setError(err.message || 'Something went wrong.');

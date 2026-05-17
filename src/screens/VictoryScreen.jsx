@@ -42,7 +42,7 @@ export default function VictoryScreen({ guess, step, stats, onPlayAgain }) {
           {guess?.name || 'Your character'}
         </p>
 
-        {/* Stats */}
+
         <div className="flex gap-4 mb-9 flex-wrap justify-center">
           {[
             { value: step + 1, label: 'Questions' },

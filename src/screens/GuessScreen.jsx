@@ -14,9 +14,9 @@ export default function GuessScreen({ guess, onYes, onNo }) {
           Is this your character?
         </h2>
 
-        {/* Character Card */}
+
         <div className="animate-card-reveal bg-navy-800/70 backdrop-blur-xl border border-amber-500/20 rounded-3xl overflow-hidden w-full max-w-[340px] mb-8 shadow-[0_8px_40px_rgba(245,158,11,0.15),0_8px_32px_rgba(0,0,0,0.4)]">
-          {/* Image */}
+
           <div className="relative w-full aspect-square bg-gradient-to-br from-navy-800 to-navy-900 overflow-hidden">
             {guess?.image && !imgError && (
               <img
@@ -34,7 +34,6 @@ export default function GuessScreen({ guess, onYes, onNo }) {
             )}
           </div>
 
-          {/* Info */}
           <div className="p-5">
             <h3 className="font-display text-xl font-bold text-slate-100 mb-1.5">
               {guess?.name || 'Unknown'}
@@ -47,7 +46,7 @@ export default function GuessScreen({ guess, onYes, onNo }) {
           </div>
         </div>
 
-        {/* Actions */}
+
         <div className="flex gap-4 flex-wrap justify-center">
           <button
             onClick={onYes}

@@ -53,7 +53,7 @@ export default function VictoryScreen({ guess, step, stats, onPlayAgain }) {
               key={stat.label}
               className="bg-navy-800/70 backdrop-blur-lg border border-mystic-400/15 rounded-2xl px-6 py-4 min-w-[100px]"
             >
-              <span className="block font-display text-2xl font-bold text-mystic-300">
+              <span className="block font-display text-2xl font-bold text-mystic-400">
                 {stat.value}
               </span>
               <span className="block text-xs text-slate-500 uppercase tracking-wider mt-1">
@@ -66,7 +66,7 @@ export default function VictoryScreen({ guess, step, stats, onPlayAgain }) {
         <button
           onClick={onPlayAgain}
           className="btn-glow relative inline-flex items-center gap-2 px-8 py-4 rounded-full
-            bg-gradient-to-br from-mystic-500 to-mystic-600 text-white font-semibold text-lg
+            bg-gradient-to-br from-mystic-500 to-mystic-700 text-white font-semibold text-lg
             shadow-[0_4px_20px_rgba(124,58,237,0.4)] hover:shadow-[0_6px_30px_rgba(124,58,237,0.6)]
             hover:-translate-y-0.5 active:scale-95 transition-all duration-300"
         >

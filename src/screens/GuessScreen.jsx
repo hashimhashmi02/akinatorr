@@ -10,7 +10,7 @@ export default function GuessScreen({ guess, onYes, onNo }) {
     <section className="absolute inset-0 flex items-center justify-center" aria-label="Guess">
       <div className="flex flex-col items-center text-center px-6 max-w-[520px] w-full">
 
-        <h2 className="font-display text-2xl text-amber-400 mb-7">
+        <h2 className="font-display text-2xl text-amber-500 mb-7">
           Is this your character?
         </h2>
 
@@ -51,7 +51,7 @@ export default function GuessScreen({ guess, onYes, onNo }) {
           <button
             onClick={onYes}
             className="btn-glow relative inline-flex items-center gap-2 px-8 py-3.5 rounded-full
-              bg-gradient-to-br from-mystic-500 to-mystic-600 text-white font-semibold
+              bg-gradient-to-br from-mystic-500 to-mystic-700 text-white font-semibold
               shadow-[0_4px_20px_rgba(124,58,237,0.4)] hover:shadow-[0_6px_30px_rgba(124,58,237,0.6)]
               hover:-translate-y-0.5 active:scale-95 transition-all duration-300"
           >
@@ -59,7 +59,7 @@ export default function GuessScreen({ guess, onYes, onNo }) {
           </button>
           <button
             onClick={onNo}
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full
+            className="inline-flex items-center gap-3 px-8 py-3.5 rounded-full
               bg-navy-800/70 text-slate-400 border border-slate-500/20
               hover:border-mystic-400 hover:text-slate-100 hover:bg-mystic-500/10
               active:scale-95 transition-all duration-300"

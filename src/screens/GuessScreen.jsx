@@ -10,11 +10,9 @@ export default function GuessScreen({ guess, onYes, onNo }) {
     <section className="absolute inset-0 flex items-center justify-center" aria-label="Guess">
       <div className="flex flex-col items-center text-center px-6 max-w-[520px] w-full">
 
-        <h2 className="font-display text-2xl text-amber-500 mb-7">
-          Is this your character?
-        </h2>
-
-
+        <h1 className="font-display text-2xl text-amber-500 mb-7">
+          Is this your character??
+        </h1>
         <div className="animate-card-reveal bg-navy-800/70 backdrop-blur-xl border border-amber-500/20 rounded-3xl overflow-hidden w-full max-w-[340px] mb-8 shadow-[0_8px_40px_rgba(245,158,11,0.15),0_8px_32px_rgba(0,0,0,0.4)]">
 
           <div className="relative w-full aspect-square bg-gradient-to-br from-navy-800 to-navy-900 overflow-hidden">

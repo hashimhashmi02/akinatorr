@@ -5,7 +5,6 @@ export default function WelcomeScreen({ onPlay, stats }) {
     <section className="absolute inset-0 flex items-center justify-center animate-slide-up" aria-label="Welcome">
       <div className="flex flex-col items-center text-center px-6 max-w-[520px] w-full">
         <CrystalBall />
-
         <h1 className="mb-4">
           <span className="block font-display text-[clamp(2.2rem,8vw,3.5rem)] font-black text-gradient-title animate-gradient-shift bg-[length:200%_200%]">
             Akinator
@@ -17,7 +16,7 @@ export default function WelcomeScreen({ onPlay, stats }) {
 
         <p className="text-slate-400 text-lg leading-relaxed mb-9 max-w-[380px]">
           Think of a real or fictional character.<br />
-          I will try to guess who it is.
+          I will try to guess who it is.!
         </p>
 
         <button
@@ -30,7 +29,6 @@ export default function WelcomeScreen({ onPlay, stats }) {
           <span>✨</span>
           <span>Play</span>
         </button>
-
         {stats.totalGames > 0 && (
           <p className="mt-8 text-sm text-slate-500">
             🎮 {stats.totalGames} games played · 🏆 {stats.wins} correct guesses

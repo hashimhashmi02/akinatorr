@@ -10,13 +10,13 @@ export default function WelcomeScreen({ onPlay, stats }) {
             Akinator
           </span>
           <span className="block font-display text-[clamp(0.9rem,3vw,1.2rem)] text-slate-400 tracking-[4px] uppercase mt-1">
-            The Web Genie
+            The Genie
           </span>
         </h1>
 
         <p className="text-slate-400 text-lg leading-relaxed mb-9 max-w-[380px]">
           Think of a real or fictional character.<br />
-          I will try to guess who it is.!
+          I'll try to guess who it is!!
         </p>
 
         <button

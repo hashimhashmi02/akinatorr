@@ -11,7 +11,7 @@ function createConfetti() {
       border-radius:${Math.random() > 0.5 ? '50%' : '2px'};
       pointer-events:none; z-index:50;
       animation:confetti-fall ${Math.random() * 2 + 2}s linear forwards;
-      animation-delay:${Math.random() * 0.5}s;
+      animation-delay:${Math.random() * 0.4}s;
     `;
     document.body.appendChild(el);
     setTimeout(() => el.remove(), 4000);

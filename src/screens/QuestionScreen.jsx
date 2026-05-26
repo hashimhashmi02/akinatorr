@@ -12,8 +12,8 @@ export default function QuestionScreen({ question, step, progress, isProcessing,
       <div className="flex flex-col items-center text-center px-6 max-w-[520px] w-full">
 
 
-        <div className="w-full max-w-[440px] mb-6">
-          <div className="flex items-baseline justify-center gap-0.5 mb-3 font-display">
+        <div className="w-full max-w-[440px] mb-5">
+          <div className="flex items-baseline justify-center gap-0.5 mb-2 font-display">
             <span className="text-xl font-bold text-mystic-300">{step + 1}</span>
             <span className="text-slate-500 text-sm">/</span>
             <span className="text-slate-500 text-sm">80</span>

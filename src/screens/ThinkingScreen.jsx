@@ -19,7 +19,7 @@ export default function ThinkingScreen() {
           </div>
         </div>
         <p className="font-display text-xl text-mystic-300 animate-pulse-opacity">
-          I think I know who it is...
+          I think I know who it is......!!!!
         </p>
       </div>
     </section>

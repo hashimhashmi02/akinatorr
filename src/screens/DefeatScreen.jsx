@@ -10,7 +10,7 @@ export default function DefeatScreen({ onPlayAgain }) {
         <h2 className="font-display text-[clamp(1.6rem,5vw,2.2rem)] text-red-400 mb-3">
           You beat me!
         </h2>
-        <p className="text-slate-400 mb-9">
+        <p className="text-slate-400 mb-8">
           I couldn't figure out your character this time.
         </p>
 

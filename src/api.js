@@ -1,5 +1,3 @@
-
-
 const API_BASE = '/api';
 
 /**
@@ -19,10 +17,8 @@ export async function startGame(region = 'en', childMode = true) {
     const err = await res.json().catch(() => ({}));
     throw new Error(err.error || 'Failed to start game');
   }
-
   return res.json();
 }
-
 /**
  * Submit an answer to the current question
  * @param {string} sessionId
